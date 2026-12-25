@@ -3,24 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>СНТ «Шахтёр» — официальный сайт</title>
-<style>
-body { background-color: #f4f1e8; }
-.hero { margin: 20px auto; max-width: 1100px; }
-.hero img { width: 100%; border-radius: 14px; box-shadow: 0 4px 18px rgba(0,0,0,0.15); }
-.hero figcaption { text-align: center; color: #6b7d6b; margin-top: 8px; font-size: 15px; }
-<figure class="hero">
-  <img src="reservoir.jpg" alt="Озеро на территории СНТ">
-  <figcaption>Наши места: водохранилище рядом с товариществом</figcaption>
-</figure>
-<style>
+<title>СНТ «Шахтёр» — официальный сайт</title><style>
 :root{
   --green-dark:#2d5a27; --green:#4a7c3f; --green-light:#e8efe2;
   --cream:#f6f4ec; --ink:#2b2b23; --amber:#c97b1a; --line:#d8d4c4;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:"PT Sans",Arial,sans-serif;color:var(--ink);background:var(--green-light);font-size:17px;line-height:1.55}
+body{font-family:"PT Sans",Arial,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.55}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--green-dark);line-height:1.25}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 section{padding:56px 0}
@@ -51,7 +41,7 @@ header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line)
 .cat-block h3{font-size:21px;padding-bottom:8px;border-bottom:2px solid var(--green-light);margin-bottom:12px}
 table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
 th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{background:var(--green-dark);color:#fff;position:sticky;top:52px}
+th{background:var(--green-dark);color:#fff}
 tr:hover td{background:var(--green-light)}
 .doc-link{color:var(--amber);font-weight:bold;text-decoration:none}
 .doc-link:hover{text-decoration:underline}
@@ -78,6 +68,14 @@ footer a{color:#fff}
   .nav{gap:8px}
 }
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+/* фото водохранилища */
+.lake-photo{max-width:1080px;margin:0 auto;padding:0 20px}
+.lake-photo img{width:100%;display:block;border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,0.15)}
+.lake-photo figcaption{text-align:center;color:#6b7d6b;margin-top:8px;font-size:15px}
+
+/* ====== ОБЩИЙ ФОН САЙТА: поменяйте код цвета на свой ====== */
+body{background-color:#f4f1e8}
 </style>
 </head>
 <body>
@@ -128,6 +126,11 @@ footer a{color:#fff}
     </svg>
   </div>
 </section>
+<figure class="lake-photo">
+  <img src="reservoir.jpg" alt="Водохранилище рядом с товариществом">
+  <figcaption>Наши места: водохранилище рядом с товариществом</figcaption>
+</figure>
+
 
 <section id="about">
   <div class="wrap">
@@ -174,7 +177,6 @@ footer a{color:#fff}
       <div class="tscroll"><table>
         <thead><tr><th>Название</th><th>Дата</th><th>Статус</th><th>Файл</th></tr></thead>
         <tbody>
-          <tr><td>Устав СНТ «Шахтёр»</td><td>[дата]</td><td>[действующий]</td><td><a class="doc-link" href="#">Скачать PDF</a></td></tr>
           <tr><td>Устав СНТ «Шахтёр»</td><td>[дата]</td><td>[действующий]</td><td><a class="doc-link" href="#">Скачать PDF</a></td></tr>
           <tr><td>Свидетельство о государственной регистрации</td><td>[дата]</td><td>[действующий]</td><td><a class="doc-link" href="#">Скачать PDF</a></td></tr>
           <tr><td>Выписка из ЕГРЮЛ</td><td>[дата]</td><td>[действующий]</td><td><a class="doc-link" href="#">Скачать PDF</a></td></tr>
@@ -233,7 +235,6 @@ footer a{color:#fff}
       <h3>Финансово-отчетная документация</h3>
       <div class="tscroll"><table>
         <thead><tr><th>Название</th><th>Дата</th><th>Статус</th><th>Файл</th></tr></thead>
-          <tr><td>0 квартал 2026 года</td><td>[дата]</td><td>[опубликован]</td><td><a class="doc-link" href="#">Скачать PDF</a></td></tr>
           <tr><td>1 квартал 2026 года</td><td>[дата]</td><td>[опубликован]</td><td><a class="doc-link" href="#">Скачать PDF</a></td></tr>
           <tr><td>2 квартал 2026 года</td><td>[дата]</td><td>[опубликован]</td><td><a class="doc-link" href="#">Скачать PDF</a></td></tr>
           <tr><td>3 квартал 2026 года</td><td>[дата]</td><td>[опубликован]</td><td><a class="doc-link" href="#">Скачать PDF</a></td></tr>
